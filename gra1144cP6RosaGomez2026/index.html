@@ -6,7 +6,26 @@
 <style type="text/css">
 body {
     margin: 0;
-    background-color: lightgrey;
+    background-color: #f4f1eb;
+    font-family: arial,sans-serif;
+    font-size: 16px;
+    padding: 0;
+    color: #222222;
+}
+wrapper {
+    width: 100%;
+    margin: 0 auto;
+    min-width: 1400px;
+    background-color: ffffff;
+    padding: 30px;
+    min-height: 100vh;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    column-gap: 35px;
 }
 body wrapper {
     width: 1366px;
@@ -15,54 +34,163 @@ body wrapper {
     display: block;
 }
 header {
-    color: black;
-    background-color: #E4E7E8;
-    width: 0px;
+    width: 100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 15px 30px;
+	box-sizing: border-box;
+	background-color: black;
+	
+	
+    
+    
 }
 main {
-    display: grid;
-	grid-template-columns: 48.5% 48.5%;
-	gap:16px;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: row;
+    width: 100%;
+    gap: 16px;
+    flex-wrap: no-wrap;    
+}
+body wrapper footer {
+    width: 0%;
 }
 #apparel {
-    position: relative;
-    width: 150px;
-    height: auto;
+    height: 900px;
+    padding: 0;
+    width: 52%;
+    box-sizing: border-box;
+    position: relative; 
+	margin-left: -50px;
+	
+       
+    
 }
-#productImage   {
-    width: auto;
+#apparel img   {
+    width: 100%;
+	height: 900px;
+    display: block;
+    position: absolute;
+    padding: 0;
+	top:0;
+	left:0;
+    object-fit: contain;	
+}
+#description {
+    width: 45%;
+    height: 900px;
+	padding:20px		
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;	
+	
+      
+    
+  
+}
+#description p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555555;
+}
+#description h3 {
+    font-size: 22px;
+    color: #222222;
+    font-weight: bold;
+}
+#description h2 {
+    font-family: Arial;
+    font-size: 28px;
+    font-weight: Bold;
+    color: #222222;
+}
+#colors button  {
+    border: thick solid white;
+    width: 50px;
+    margin: 10px;
+    border-radius: 25px;
+    height: 50px;
+}
+#colors button:hover {
+    border-color: #010101;
+}
+section {
+    width: 655.px;
+    height: 983.5px;
+}
+#brown-btn {
+    background-color: #402313;
+    border: thick solid white;
+}
+#green-btn {
+    background-color: #0D2F14;
+}
+#colors #purple-btn {
+}
+#purple-btn {
+    background-color: #3E1C4E;
 }
 .logo {
     background-image: url(logo.png);
     width: 200px;
     display: block;
+	height: auto;
 }
-#description {
-    width: 50%;
-    display: inline-block;
-    margin-right: -4px;
-    padding-left: 40px;
-    -webkit-box-sizing: border-box;
-    -moz-box-sizing: border-box;
-    box-sizing: border-box;
-    vertical-align: top;
-}
-#description ul {
+	
+	
+nav {
+     
     display: flex;
-    flex-direction: row;
-    column-gap: 20px;
-    padding: 0;
-    list-style-type: none;
+	margin: 0;
+	align-items: center
+	
 }
-#description li {
-    display: inline-block;
-    padding: 8px 14px;
-    border: 1px solid black;
-    margin-right: 8px;
-    list-style-type: none;
-    -webkit-box-shadow: 0px 0px #000000;
-    box-shadow: 0px 0px #000000;
-    cursor: pointer;
+
+    
+	
+   
+
+
+	
+nav ul {
+ display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+    align-items: center;
+	column-gap: 35px;
+	list-style: none;
+	padding: 0;
+	margin: 0 ;
+		
+}
+	
+	
+nav li a {
+ transition: color 0.3s ease;	
+text-decoration: none;
+color: #333333;
+font-size: 16px;
+
+
+
+	}
+
+	nav li a:hover{
+		color:#009FE3;
+		cursor: pointer;
+		background-color: transparent;
+		
+		
+		
+	}
+	
+	
+
+
+@media screen{
 }
 </style>
 <script type="text/javascript">
@@ -87,56 +215,71 @@ function MM_swapImage() { //v3.0
   var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
    if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
 }
+function MM_showHideLayers() { //v9.0
+  var i,p,v,obj,args=MM_showHideLayers.arguments;
+  for (i=0; i<(args.length-2); i+=3) 
+  with (document) if (getElementById && ((obj=getElementById(args[i]))!=null)) { v=args[i+2];
+    if (obj.style) { obj=obj.style; v=(v=='show')?'visible':(v=='hide')?'hidden':v; }
+    obj.visibility=v; }
+}
 </script>
 </head>
 
 <body onLoad="MM_preloadImages('shim long sleeve - dark brown-rev.jpg.jpg','green-back.jpg','purple-back.jpg')">
 <wrapper>
   <header><img src="logo.png" alt="primark logo" class="logo">
-    <h1></h1>
-  </header>
-  <main>
-    <section id="apparel"><a href="#" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('productimage','','brown-back.jpg',1)"><img src="brown-front.jpg" alt="Dark brown Shim long sleeve" width="600" height="900" id="productimage"></a><a href="#" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('green image','','green-back.jpg',1)"><img  src="green-front.jpg" alt="Green Shim Long Sleeve"
+    <nav>
+      <ul>
+        <li><a href="#">Woman</a></li>
+        <li><a href="#">Men</a></li>
+        <li><a href="#">Baby</a></li>
+		 <li><a href="#">Kids</a></li>
+		  <li><a href="#">Home</a></li>
+		  <li><a href="#">Beauty</a></li>
+      </ul>
+    </nav>
+</header>
+<main>
+    <section id="apparel"><a href="#" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('brownimage','','brown-back.jpg',1)"><img src="brown-front.jpg" alt="Dark brown Shim long sleeve" width="600" height="900" id="brownimage"></a><a href="#" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('GreenImage','','green-back.jpg',1)"><img  src="green-front.jpg" alt="Green Shim Long Sleeve"
 	width="600" height="900"
 	id="GreenImage">
 	</a><a href="#" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('purpleImage','','purple-back.jpg',1)"><img src="purple-front.jpg" alt="Purple Shim Long Sleeve" width="600" height="900" id="purpleImage"></a></section>
 <section id="description">
-  <h2>Shim Long Sleeve </h2>
+  <h2>Shim Long Sleeve Top </h2>
   <p>This top is made of fabric all over shimmer with round neckline.Giving a long fitted sleeves body see through. </p>
-  <p> &#36;12.99 </p>
+  <h3> &#36;12.99 </h3>
   <h3>Colors</h3>
-  <div class = "colors">
-	  
-  <button class= "swatch brown"
+  <div id="colors">
+  
+  <button id="brown-btn" onClick="MM_showHideLayers('brownimage','','show','GreenImage','','hide','purpleImage','','hide')"
   data-front="brown-front.jpg"
   data-back="brown-back.jpg">
-  Brown
+  
   </button>
-  <button class= "swatch green"
+  <button id="green-btn" onClick="MM_showHideLayers('brownimage','','hide','GreenImage','','show','purpleImage','','hide')"
    data-front="green-front.jpg"
    data-back="green-back.jpg">
-   Green
-								   </button>
-   <button class="swatch purple"
+   
+	    </button>
+   <button id="purple-btn" onClick="MM_showHideLayers('brownimage','','hide','GreenImage','','hide','purpleImage','','show')"
    data-front="purple-front.jpg"
     data-back="purple-back.jpg">
-	 Purple
+	 
 	  </button>
 	</div>
-		  
-  <h4> &nbsp;Sizes</h4>
-  <p></p>
-  <ul>
-    <li>XS</li>
-    <li>S</li>
-    <li>M</li>
-    <li>L</li>
-    <li>XL</li>
-  </ul>
-  <h5> Quanity</h5>
+<h3>Sizes</h3>
+<div id="sizes">
+  <button>XS</button>
+  <button>S</button>
+  <button>M</button>
+  <button>L</button>
+  <button>XL</button>
+</div>
+<button id="cart">Add to Cart</button>
 </section>
   </main>
   <footer></footer>
+ <p>© 2026, Rosa Gomez. This is a fictitious web page created solely for the purpose of education and training. All products and people associated with this web page are also fictitious. Any resemblance to real brands, products, or people is purely coincidental. Information provided about the product is also fictitious and should not be construed to be representative of actual products on the market in a similar product category.</p>
 </wrapper>
 </body>
 </html>
