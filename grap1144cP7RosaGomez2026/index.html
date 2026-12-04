@@ -1,0 +1,140 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>DestoraTravel webpage|RosaGomez2026</title>
+<style type="text/css">
+body {
+    margin: 0;
+    padding: 0;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(Japan.jpg);
+    background-color: rgba(0,0,0,0.51);
+    display: block;
+}
+header {
+    background-color: white;
+    background-attachment: fixed;
+    display: block;
+    unicode-bidi: isolated;
+    padding: 0;
+    border-top-width: medium;
+    margin: 32px auto;
+    height: 72px;
+    width: auto;
+}
+.logo {
+    width: auto;
+    height: 75px;
+    margin-left: 32px;
+    background-image: url(logo.png);
+}
+wrapper   {
+    margin: 32px auto;
+    display: block;
+    border-radius: 16px;
+    width: 1366px;
+    background-attachment: fixed;
+    -webkit-box-shadow: 0px 0px;
+    box-shadow: 0px 0px;
+    padding: 20px;
+    background-repeat: no-repeat;
+    background-color: rgba(255,255,255,0.50);
+}
+#Tabs1ul {
+    background-image: none;
+    border: none;
+    background-color: Transparent;
+}
+#Tabs1 {
+    background-image: none;
+    border: none;
+    background-color: Transparent;
+}
+#tabs1li {
+    background-image: none;
+    background-color: rgba(255,255,255,0.25);
+    margin: 8px;
+    text-align: center;
+    border-width: thin;
+    border-radius: 8px;
+    border-style: solid;
+}
+#tabs1li:hover {
+    background-color: rgba(0,153,255,1.00);
+}
+#tabs1a {
+    color: #FFFFFF;
+    font-family: Oswald,Sans-Serif;
+}
+input {
+    margin: 10px;
+    padding: 10px;
+    width: 23%;
+    font-family: oswald,san-serif;
+    border-radius: 5px;
+    border-style: solid;
+    border-width: thin;
+}
+#tab1div p select {
+    padding: 10px;
+    margin-right: -4px;
+}
+</style>
+<link href="jQueryAssets/jquery-ui.theme.min.css" rel="stylesheet" type="text/css">
+<link href="jQueryAssets/jquery-ui.min.css" rel="stylesheet" type="text/css">
+<link href="jQueryAssets/jquery-ui.structure.min.css" rel="stylesheet" type="text/css">
+<script src="jQueryAssets/jquery-3.7.1.min.js"></script>
+<script src="jQueryAssets/jquery-ui.min.js"></script>
+</head>
+
+<body>
+<header>
+	<img src="logo.png" alt="" width="165" height="40"></header>
+<wrapper>
+    <div id="Tabs1">
+      <ul>
+        <li><a href="#tabs-1">Flights</a></li>
+        <li><a href="#tabs-2">Hotels</a></li>
+        <li><a href="#tabs-3">Cars</a></li>
+        <li><a href="#tabs-4">Cruises</a></li>
+        <li><a href="#tabs-5">Activities</a></li>
+      </ul>
+      <div id="tabs-1">
+        <p><input type="text" placeholder="Leaving From">
+          <input type="text" placeholder="MM/DD/YYYY">
+          <input type="text" placeholder="Going to">
+          <input type="text" placeholder="MM/DD/YYYY">
+          <input type="text" placeholder="Number of Travelers">
+<select>
+  <option></option>
+  <option></option>
+  <option></option>
+  <option></option>
+  <option></option>
+</select>
+        </p>
+      </div>
+      <div id="tabs-2">
+        <p>Content 2</p>
+      </div>
+      <div id="tabs-3">
+        <p>Content 3</p>
+      </div>
+      <div id="tabs-4">
+        <p>Content 4</p>
+      </div>
+      <div id="tabs-5">
+        <p>Content 5</p>
+      </div>
+    </div>
+  </wrapper>
+<script type="text/javascript">
+$(function() {
+	$( "#Tabs1" ).tabs(); 
+});
+</script>
+</body>
+</html>
