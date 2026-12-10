@@ -6,135 +6,152 @@
 <style type="text/css">
 body {
     margin: 0;
-    padding: 0;
-    background-attachment: fixed;
     background-size: cover;
-    background-repeat: no-repeat;
     background-image: url(Japan.jpg);
-    background-color: rgba(0,0,0,0.51);
-    display: block;
+    height:100vh;
+	background-position: center center;
+  
 }
 header {
-    background-color: white;
-    background-attachment: fixed;
-    display: block;
-    unicode-bidi: isolated;
-    padding: 0;
-    border-top-width: medium;
-    margin: 32px auto;
     height: 72px;
-    width: auto;
+    background-color: ivory;
 }
+.wrapper   {
+    width: 1366px;
+    margin: auto;
+    display: inline;
+    height: 700px;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.50);
+}	
+ 
+   
+
+    
+
+
+
+
+	}
 .logo {
     width: auto;
-    height: 75px;
+    height: 100px;
     margin-left: 32px;
-    background-image: url(logo.png);
 }
-wrapper   {
-    margin: 32px auto;
-    display: block;
-    border-radius: 16px;
-    width: 1366px;
-    background-attachment: fixed;
-    -webkit-box-shadow: 0px 0px;
-    box-shadow: 0px 0px;
-    padding: 20px;
-    background-repeat: no-repeat;
-    background-color: rgba(255,255,255,0.50);
+	
+header {
+    header {
+    height: 72px;
+    background-color: #0a438b;
+	}
+
 }
-#Tabs1ul {
+#Tabs1 ul {
     background-image: none;
     border: none;
-    background-color: Transparent;
+    background-color: transparent;
 }
 #Tabs1 {
+    background-color: transparent;
     background-image: none;
-    border: none;
-    background-color: Transparent;
+   
 }
-#tabs1li {
-    background-image: none;
-    background-color: rgba(255,255,255,0.25);
-    margin: 8px;
-    text-align: center;
-    border-width: thin;
-    border-radius: 8px;
-    border-style: solid;
+#tabs-1,#tabs-2,#tabs-3,#tabs-4,#tabs-5{
+    background-color: rgba(255,255,255,0.50)
 }
-#tabs1li:hover {
-    background-color: rgba(0,153,255,1.00);
-}
-#tabs1a {
-    color: #FFFFFF;
-    font-family: Oswald,Sans-Serif;
-}
-input {
+#Tabs1 div p input        {
+    padding: 10px;
     margin: 10px;
-    padding: 10px;
-    width: 23%;
-    font-family: oswald,san-serif;
     border-radius: 5px;
-    border-style: solid;
-    border-width: thin;
+    height: 23px;
 }
-#tab1div p select {
+#Tabs1 div p select        {
     padding: 10px;
-    margin-right: -4px;
+}
+
+}
+.searchbtn {
+    background-color: #0d5ab9;
+    border-radius: 10px; 
+	color: white;
 }
 </style>
-<link href="jQueryAssets/jquery-ui.theme.min.css" rel="stylesheet" type="text/css">
-<link href="jQueryAssets/jquery-ui.min.css" rel="stylesheet" type="text/css">
-<link href="jQueryAssets/jquery-ui.structure.min.css" rel="stylesheet" type="text/css">
-<script src="jQueryAssets/jquery-3.7.1.min.js"></script>
-<script src="jQueryAssets/jquery-ui.min.js"></script>
+<link href="jQueryAssets/jquery.ui.core.min.css" rel="stylesheet" type="text/css">
+<link href="jQueryAssets/jquery.ui.theme.min.css" rel="stylesheet" type="text/css">
+<link href="jQueryAssets/jquery.ui.tabs.min.css" rel="stylesheet" type="text/css">
+<script src="jQueryAssets/jquery-1.11.1.min.js"></script>
+<script src="jQueryAssets/jquery.ui-1.10.4.tabs.min.js"></script>
 </head>
 
 <body>
 <header>
-	<img src="logo.png" alt="" width="165" height="40"></header>
+  <img src="logo.png" alt="" width="165" height="40">
+</header>
+
 <wrapper>
-    <div id="Tabs1">
-      <ul>
-        <li><a href="#tabs-1">Flights</a></li>
-        <li><a href="#tabs-2">Hotels</a></li>
-        <li><a href="#tabs-3">Cars</a></li>
-        <li><a href="#tabs-4">Cruises</a></li>
-        <li><a href="#tabs-5">Activities</a></li>
-      </ul>
-      <div id="tabs-1">
-        <p><input type="text" placeholder="Leaving From">
-          <input type="text" placeholder="MM/DD/YYYY">
-          <input type="text" placeholder="Going to">
-          <input type="text" placeholder="MM/DD/YYYY">
-          <input type="text" placeholder="Number of Travelers">
-<select>
-  <option></option>
-  <option></option>
-  <option></option>
-  <option></option>
-  <option></option>
-</select>
-        </p>
-      </div>
-      <div id="tabs-2">
-        <p>Content 2</p>
-      </div>
-      <div id="tabs-3">
-        <p>Content 3</p>
-      </div>
-      <div id="tabs-4">
-        <p>Content 4</p>
-      </div>
-      <div id="tabs-5">
-        <p>Content 5</p>
-      </div>
+  <div id="Tabs1">
+    <ul>
+      <li><a href="#tabs-1">Flights</a></li>
+      <li><a href="#tabs-2">Hotels</a></li>
+      <li><a href="#tabs-3">Cars</a></li>
+      <li><a href="#tabs-4">Activities</a></li>
+      <li><a href="#tabs-5">Cruises</a></li>
+    </ul>
+    <div id="tabs-1">
+      <p>
+        <input type="text" placeholder="Leaving from">
+        <input type="date">
+        <input type="text" placeholder="Going to">
+        <input type="date">
+        <select name="select2">
+          <option value="0">Number of Travelers</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+        </select>
+        <input type="submit" class="searchbtn" value="Search">
+      </p>
     </div>
-  </wrapper>
-<script type="text/javascript">
+    <div id="tabs-2">
+      <p>
+        <input type="text" placeholder="Where to stay">
+        <input type="date">
+        <input type="text" placeholder= "MM/DD/YYYY ">
+       </p> 
+    </div>
+    <div id="tabs-3">
+      <p>
+        <input type="text" placeholder="Pick Up">
+        <input type="date">
+        <input type="time">
+        <input type="text" placeholder="Return">
+        <input type="date">
+        <input type="time">
+      </p>
+    </div>
+    <div id="tabs-4">
+      <p>
+        <input type="text" placeholder="Going to">
+        <input type="date">
+        <input type="text" placeholder="MM/DD/YYYY">
+        </p>
+    </div>
+    <div id="tabs-5">
+      <p>
+        <input type="text" placeholder="Going To">
+        <input type="date">
+        <input type="text" placeholder="Departing">
+        <input type="Duration"></p>
+    </div>
+    <script type="text/javascript">
 $(function() {
 	$( "#Tabs1" ).tabs(); 
 });
-</script>
+    </script>
+  
+</wrapper>
+<footer></footer>		
 </body>
 </html>
